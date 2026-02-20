@@ -1,0 +1,38 @@
+{% extends "myapp/base.html" %}
+{% load static%}
+{% block title %}welcome to see through optics{% endblock %}
+{% block content %}
+<h2>Optic shop</h2>
+<p>welcome to see through optic shop. Best eye care services in your town.
+At see through optics, we are committed to delivering comprehensive eye care with precision, professionalism, and compassion. Our experienced optometrists provide thorough eye examinations using advanced diagnostic technology to ensure accurate prescriptions and early detection of eye conditions.
+
+We offer a carefully curated collection of high-quality frames and lenses tailored to your vision needs and personal style. Whether you need prescription glasses, contact lenses, or specialized vision care, our team is here to guide you every step of the way.
+
+Your eyesight is invaluable — and protecting it is our priority.</p>
+<div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="{%static 'images/eye.jpg'%}" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="{%static 'images/glass.jpg'%}" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+    <img src="{% static 'images/see.jpg' %}" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+{% endblock %}

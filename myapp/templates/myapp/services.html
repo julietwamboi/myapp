@@ -1,0 +1,53 @@
+{% extends "myapp/base.html" %}
+{% load static %}
+{% block title %}our services{% endblock %}
+{% block content %}
+<h2>OUR SERVICES</h2>
+<p>At See Through Optics, we offer the following services with care.</p>
+
+<div class="container py-3">
+  <div class="row g-4">
+    <div class="col-md-4 d-flex">
+      <div class="card h-100 w-100">
+        <div class="card-body">
+          <h2 class="h4">Comprehensive Eye Exams</h2>
+          <p class="mb-0">We provide thorough eye examinations to assess your vision and overall eye health. Our exams help detect conditions such as nearsightedness, farsightedness, astigmatism, and early signs of eye diseases. Why it matters: early detection protects your vision long-term.</p>
+          <img src="{% static 'images/exm.jpg' %}" class="img-fluid mt-3 rounded" alt width="380px" height="600px">
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 d-flex">
+      <div class="card h-100 w-100">
+        <div class="card-body">
+          <h2 class="h4">Prescription Glasses</h2>
+          <p class="mb-0">Choose from a wide range of stylish, high-quality frames and lenses tailored to your needs. Whether you need single vision, bifocals, or progressive lenses, we ensure clarity and comfort, including blue-light protection, anti-glare coating, and lightweight durable materials.</p>
+         <img src="{% static 'images/i.jpg' %}" alt width="380px" height="400px">
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 d-flex">
+      <div class="card h-100 w-100">
+        <div class="card-body">
+          <h2 class="h4">Eye Disease Screening & Management</h2>
+          <p class="mb-0">We check for conditions such as glaucoma, cataracts, diabetic eye changes, and macular degeneration, then guide you through treatment or referrals when necessary. We also coordinate care with specialists to ensure complete support.</p>
+         <img src="{%static 'images/j.pjpg' %}" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+<p>
+  Healthy vision is essential for learning and development. Our child-friendly exams detect early vision problems and ensure your child sees clearly at school and at home. Children's vision plays a key role in learning and development, so we provide gentle and thorough eye exams designed specifically for kids.
+</p>
+
+<p>
+  At See Through Optics, your vision and comfort are our priority. We combine professional eye care with personalized service to help you see clearly and confidently.
+</p>
+{% endblock %}

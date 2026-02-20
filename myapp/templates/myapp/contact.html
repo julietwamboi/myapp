@@ -1,0 +1,53 @@
+{% extends "myapp/base.html" %}
+{% block title %}contact us{% endblock %}
+{% block content %}
+<section class="py-5">
+  <div class="container">
+    <div class="row mb-4">
+      <div class="col-lg-8">
+        <h2 class="fw-bold mb-2 text-capitalize">Contact Us</h2>
+        <p class="text-muted mb-0">
+          We are available at any time. Reach out for appointments, eyewear support, or any questions about your eye care.
+        </p>
+      </div>
+    </div>
+
+    <div class="row g-4 align-items-stretch">
+      <div class="col-lg-6 d-flex">
+        <div class="card shadow-sm border-0 w-100">
+          <div class="card-body p-0">
+            <div class="p-4 pb-2">
+              <h3 class="h5 mb-0 text-capitalize">Our Location</h3>
+            </div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.8204652191807!2d36.81561877375173!3d-1.2814564987063592!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f10d3a195869f%3A0x5a75d972d7189271!2sHazina%20Trade%20Centre!5e0!3m2!1sen!2ske!4v1771406178609!5m2!1sen!2ske" width="100%" height="420" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 d-flex">
+        <div class="card shadow-sm border-0 w-100">
+          <div class="card-body p-4">
+            <h3 class="h5 mb-4 text-capitalize">Send a Message</h3>
+            <form method="POST">
+              {% csrf_token %}
+              <div class="mb-3">
+                <label for="fullname" class="form-label text-capitalize">Full Name</label>
+                <input type="text" name="fullname" id="fullname" class="form-control form-control-lg" required>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label text-capitalize">Email</label>
+                <input type="email" name="email" id="email" class="form-control form-control-lg" required>
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label text-capitalize">Message</label>
+                <textarea name="message" id="message" rows="6" class="form-control" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary w-100 py-2 text-capitalize">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
